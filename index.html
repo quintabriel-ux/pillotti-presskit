@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-l="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pillotti · Press Kit</title>
+<meta name="description" content="Pillotti — DJ e produtor de psytrance de Bento Gonçalves, Brasil. Dark psytrance com alma de jazz e blues. Booking: Tupinikin Music Agency.">
+<meta property="og:title" content="Pillotti · Press Kit">
+<meta property="og:description" content="Dark psytrance com alma de jazz e blues. Booking: Tupinikin Music Agency.">
+<meta property="og:image" content="img/compartilhar.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--preto:#0a0a0a;--papel:#f3f1ec;--cinza:#8a8781;--linha:rgba(255,255,255,.14);--linha-c:rgba(10,10,10,.14);
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Inter",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--preto);color:#ecebe7;font-family:var(--sans);font-weight:300;font-size:17px;line-height:1.7;overflow-x:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+html[data-l="pt"] [lang="en"],html[data-l="en"] [lang="pt"]{display:none!important}
+
+/* barra */
+.barra{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px clamp(18px,4vw,48px);
+background:rgba(10,10,10,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .4s}
+.barra.rolou{border-color:var(--linha)}
+.barra img{height:22px;width:auto;opacity:.95}
+.barra nav{display:flex;align-items:center;gap:clamp(12px,2.4vw,30px);font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.barra nav a{text-decoration:none;opacity:.6;transition:opacity .3s}
+.barra nav a:hover{opacity:1}
+.idioma{display:flex;border:1px solid var(--linha)}
+.idioma button{background:none;border:0;color:#ecebe7;font:500 11px var(--mono);letter-spacing:.14em;padding:8px 11px;min-height:36px;cursor:pointer;opacity:.5}
+.idioma button[aria-pressed="true"]{background:#ecebe7;color:var(--preto);opacity:1}
+@media(max-width:820px){.barra nav a{display:none}}
+
+/* topo */
+.topo{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;display:flex;align-items:flex-end}
+.topo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;filter:grayscale(1) contrast(1.12) brightness(.62);transform:scale(1.06);animation:respira 22s ease-in-out infinite alternate}
+@keyframes respira{to{transform:scale(1)}}
+.topo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.25) 0%,rgba(10,10,10,0) 35%,rgba(10,10,10,.55) 72%,var(--preto) 100%)}
+.topo .conteudo{position:relative;z-index:2;width:100%;padding:0 clamp(18px,5vw,64px) clamp(60px,9vh,110px)}
+.topo .logo{width:min(560px,78vw);margin-bottom:28px}
+.topo .etq{color:#e2dfd8;text-shadow:0 1px 12px rgba(0,0,0,.8)}
+.etq{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--cinza)}
+.topo .frase{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(24px,3.4vw,40px);line-height:1.2;max-width:720px;margin:10px 0 22px}
+.generos{display:flex;flex-wrap:wrap;gap:8px}
+.generos span{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--linha);padding:6px 12px}
+.role{position:absolute;right:clamp(18px,5vw,64px);bottom:clamp(60px,9vh,110px);z-index:2;display:flex;flex-direction:column;align-items:center;gap:12px}
+.role i{display:block;width:1px;height:54px;background:linear-gradient(#ecebe7,transparent);animation:pulsa 2.4s ease-in-out infinite}
+@keyframes pulsa{0%,100%{opacity:.25;transform:scaleY(.6);transform-origin:top}50%{opacity:1;transform:scaleY(1)}}
+@media(max-width:680px){.role{display:none}}
+
+/* seções */
+section{position:relative;padding:clamp(80px,12vw,150px) clamp(18px,5vw,64px)}
+.claro{background:var(--papel);color:var(--preto)}
+.claro .etq{color:#77736b}
+.limite{max-width:1180px;margin:0 auto}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(42px,7vw,88px);line-height:1;letter-spacing:-.01em;margin:14px 0 clamp(36px,5vw,60px)}
+h2 em{font-weight:400}
+h3{font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:18px;color:var(--cinza)}
+.claro h3{color:#77736b}
+.onda{display:block;width:100%;height:28px;margin-top:clamp(50px,7vw,90px);opacity:.5}
+.onda path{fill:none;stroke:currentColor;stroke-width:1;vector-effect:non-scaling-stroke}
+
+/* aparecer ao rolar */
+.ap{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+.ap.vis{opacity:1;transform:none}
+.ap.d1{transition-delay:.1s}.ap.d2{transition-delay:.2s}.ap.d3{transition-delay:.3s}
+.sem-js .ap{opacity:1;transform:none}
+
+/* fotos */
+.foto{overflow:hidden;background:#151515}
+.foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.12);transition:transform 1.4s ease}
+@media(hover:hover){.foto:hover img{transform:scale(1.035)}}
+.faixa{height:clamp(260px,46vh,520px);padding:0}
+.faixa img{object-position:50% 50%}
+
+/* ouça */
+.ouca{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(18px,3vw,36px);align-items:start}
+.video{position:relative;aspect-ratio:16/9;background:#111;border:1px solid var(--linha);cursor:pointer;overflow:hidden}
+.video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1) brightness(.7);transition:transform 1.2s ease,filter .5s}
+.video:hover img{transform:scale(1.03);filter:grayscale(1) contrast(1.1) brightness(.85)}
+.video button{position:absolute;inset:0;margin:auto;width:78px;height:78px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:rgba(10,10,10,.35);color:#fff;cursor:pointer;transition:transform .4s,background .4s}
+.video:hover button{transform:scale(1.07);background:rgba(10,10,10,.6)}
+.video button svg{width:22px;margin-left:5px}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.legenda{margin-top:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.legenda b{font-weight:500}
+.legenda span{color:var(--cinza);font-size:15px}
+.spotify iframe{width:100%;height:352px;border:0;border-radius:12px;background:#111}
+@media(max-width:860px){.ouca{grid-template-columns:1fr}}
+
+/* bio */
+.bio{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,6vw,90px);align-items:end}
+.recorte{position:relative;align-self:stretch;display:flex;align-items:flex-end;justify-content:center;min-height:520px}
+.recorte:before{content:"";position:absolute;left:8%;right:8%;bottom:0;top:18%;border:1px solid var(--linha-c)}
+.recorte img{position:relative;width:auto;max-height:780px;filter:grayscale(1) contrast(1.08)}
+.bio p{margin-bottom:1.2em;font-size:clamp(16px,1.35vw,18px)}
+.bio p:first-of-type{font-family:var(--serif);font-size:clamp(24px,2.4vw,31px);line-height:1.35;font-weight:400}
+@media(max-width:860px){.bio{grid-template-columns:1fr}.recorte{min-height:0}.recorte img{max-height:560px}}
+
+/* números */
+.numeros{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--linha)}
+.numeros div{padding:34px 18px 10px 0;border-right:1px solid var(--linha)}
+.numeros div:last-child{border-right:0}
+.numeros div+div{padding-left:22px}
+.numeros strong{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(54px,7vw,96px);line-height:1}
+.numeros span{display:block;margin-top:10px;font-size:15px;color:#b9b6ae;max-width:220px}
+@media(max-width:760px){.numeros{grid-template-columns:1fr 1fr}.numeros div{border-bottom:1px solid var(--linha)}.numeros div:nth-child(2n){border-right:0}.numeros div:nth-child(3){padding-left:0}}
+
+/* catálogo */
+table{width:100%;border-collapse:collapse}
+.lanc td{padding:18px 10px 18px 0;border-bottom:1px solid var(--linha-c);vertical-align:baseline}
+.lanc tr:first-child td{border-top:1px solid var(--linha-c)}
+.lanc .ano{font-family:var(--mono);font-size:12px;color:#77736b;width:70px}
+.lanc .tit a{font-family:var(--serif);font-size:clamp(24px,2.6vw,32px);font-weight:500;text-decoration:none;transition:opacity .3s}
+.lanc .tit a:hover{opacity:.55}
+.lanc .tit small{display:block;font-family:var(--sans);font-size:14px;color:#77736b;margin-top:2px}
+.lanc .tipo,.lanc .selo{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#4a4740}
+.lanc .selo{text-align:right}
+@media(max-width:680px){.lanc .tipo{display:none}.lanc .selo{font-size:10px}}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);margin-top:clamp(50px,7vw,80px)}
+@media(max-width:760px){.duas{grid-template-columns:1fr}}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:1px solid var(--linha-c);padding:8px 14px;font-size:15px;transition:background .3s,color .3s}
+.tags span:hover{background:var(--preto);color:var(--papel)}
+.album{margin-top:clamp(50px,7vw,80px)}
+.album iframe{width:100%;height:166px;border:0}
+
+/* projetos */
+.projetos{display:grid;grid-template-columns:1fr 1fr;gap:clamp(18px,3vw,36px)}
+.proj{border:1px solid var(--linha);padding:clamp(26px,4vw,48px);display:flex;flex-direction:column;gap:16px}
+.proj .marca{height:130px;display:flex;align-items:center}
+.proj .marca img{max-height:130px;width:auto;opacity:.92}
+.proj .marca b{font-family:var(--serif);font-weight:500;font-size:54px;line-height:1}
+.proj h4{font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--cinza)}
+.proj a.link{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--linha);align-self:flex-start;padding-bottom:3px;margin-top:auto}
+.proj a.link:hover{border-color:#ecebe7}
+@media(max-width:760px){.projetos{grid-template-columns:1fr}}
+
+/* ao vivo */
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.6vw,18px)}
+.galeria .larga{grid-column:1/-1;aspect-ratio:16/7}
+.galeria .foto:not(.larga){aspect-ratio:3/2}
+@media(max-width:680px){.galeria{grid-template-columns:1fr}.galeria .larga{aspect-ratio:3/2}}
+.palcos{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);margin-top:clamp(50px,7vw,80px)}
+.palcos ul{list-style:none}
+.palcos li{display:flex;justify-content:space-between;gap:14px;padding:15px 0;border-bottom:1px solid var(--linha);font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);line-height:1.2}
+.palcos li span{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);white-space:nowrap;align-self:center}
+@media(max-width:860px){.palcos{grid-template-columns:1fr}}
+
+/* rider e hospitalidade */
+.rider td{padding:16px 12px 16px 0;border-bottom:1px solid var(--linha-c);vertical-align:top}
+.rider tr:first-child td{border-top:1px solid var(--linha-c)}
+.rider td:first-child{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#4a4740;width:34%;padding-top:20px}
+@media(max-width:680px){.rider tr{display:block;border-bottom:1px solid var(--linha-c);padding:14px 0}.rider tr:first-child{border-top:1px solid var(--linha-c)}.rider td{display:block;border:0!important;padding:0;width:auto!important}.rider td:first-child{padding:0 0 4px}}
+.checa{list-style:none}
+.checa li{position:relative;padding:14px 0 14px 34px;border-bottom:1px solid var(--linha-c)}
+.checa li:first-child{border-top:1px solid var(--linha-c)}
+.checa li:before{content:"";position:absolute;left:0;top:21px;width:13px;height:13px;border:1px solid currentColor}
+.checa b{font-weight:500}
+.aviso{margin-top:28px;font-size:15px;color:#4a4740;max-width:620px}
+
+/* contato */
+.contato{text-align:center}
+.contato h2{margin-bottom:18px}
+.contato .agencia{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,30px);margin-bottom:40px}
+.email{display:inline-flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center;font-family:var(--serif);font-size:clamp(26px,4.4vw,54px);text-decoration:none;border-bottom:1px solid var(--linha);padding-bottom:6px}
+.botoes{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:34px 0 70px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:1px solid rgba(255,255,255,.35);background:none;color:#ecebe7;font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .3s,color .3s}
+.btn:hover,.btn.cheio{background:#ecebe7;color:var(--preto)}
+.btn.cheio:hover{background:transparent;color:#ecebe7}
+.redes{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--linha);max-width:1180px;margin:0 auto}
+.redes a{padding:22px 8px;text-decoration:none;border-right:1px solid var(--linha);font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:background .3s,color .3s}
+.redes a:last-child{border-right:0}
+.redes a:hover{background:#ecebe7;color:var(--preto)}
+@media(max-width:760px){.redes{grid-template-columns:1fr 1fr}.redes a{border-bottom:1px solid var(--linha)}.redes a:nth-child(2n){border-right:0}}
+footer{padding:70px 18px 50px;text-align:center;border-top:1px solid var(--linha)}
+footer img{width:180px;margin:0 auto 18px;opacity:.85}
+footer p{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#5d5a55}
+.copiado{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;background:#ecebe7;color:var(--preto);font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:12px 20px;transition:.4s;z-index:60;pointer-events:none}
+.copiado.on{opacity:1;transform:translate(-50%,0)}
+
+:focus-visible{outline:1px solid #ecebe7;outline-offset:3px}
+.claro :focus-visible{outline-color:var(--preto)}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.ap{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="sem-js">
+
+<header class="barra" id="barra">
+  <a href="#topo" aria-label="Pillotti"><img src="img/logo_branco.png" alt="Pillotti"></a>
+  <nav>
+    <a href="#ouca"><span lang="pt">Ouça</span><span lang="en">Listen</span></a>
+    <a href="#bio">Bio</a>
+    <a href="#catalogo"><span lang="pt">Catálogo</span><span lang="en">Catalogue</span></a>
+    <a href="#ao-vivo"><span lang="pt">Ao vivo</span><span lang="en">Live</span></a>
+    <a href="#rider">Rider</a>
+    <a href="#contato"><span lang="pt">Contato</span><span lang="en">Booking</span></a>
+    <div class="idioma" role="group" aria-label="Idioma / Language">
+      <button type="button" data-set="pt" aria-pressed="true">PT</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </nav>
+</header>
+
+<!-- TOPO -->
+<div class="topo" id="topo">
+  <img src="img/capa.webp" alt="Pillotti tocando para o público na Rua Coberta, em Bento Gonçalves" fetchpriority="high">
+  <div class="conteudo">
+    <p class="etq ap">DJ &amp; <span lang="pt">produtor</span><span lang="en">producer</span> · Bento Gonçalves, <span lang="pt">Brasil</span><span lang="en">Brazil</span></p>
+    <h1 class="ap d1" style="margin:18px 0 0"><img class="logo" src="img/logo_branco.png" alt="Pillotti"></h1>
+    <p class="frase ap d2"><span lang="pt">Dark psytrance com alma de jazz e blues.</span><span lang="en">Dark psytrance with a jazz and blues soul.</span></p>
+    <div class="generos ap d3"><span>Psytrance</span><span>Progressive Dark</span><span>PsyBlues</span><span>Zenonesque</span></div>
+  </div>
+  <div class="role" aria-hidden="true"><span class="etq"><span lang="pt">Role</span><span lang="en">Scroll</span></span><i></i></div>
+</div>
+
+<!-- OUÇA -->
+<section id="ouca">
+  <div class="limite">
+    <p class="etq ap"><span lang="pt">Ouça enquanto lê</span><span lang="en">Listen while you read</span></p>
+    <h2 class="ap d1"><span lang="pt">O som, <em>primeiro</em></span><span lang="en">The sound, <em>first</em></span></h2>
+    <div class="ouca">
+      <div class="ap">
+        <div class="video" data-yt="cx_HGBWsnHU" data-start="946" role="button" tabindex="0" aria-label="Play: FULL SET - PsyBlues Rua Coberta">
+          <img src="https://i.ytimg.com/vi/cx_HGBWsnHU/maxresdefault.jpg" alt="" loading="lazy">
+          <button type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 20 24"><path d="M0 0l20 12L0 24z" fill="currentColor"/></svg></button>
+        </div>
+        <div class="legenda"><b>FULL SET · PsyBlues Rua Coberta</b><span lang="pt">Apresentação do álbum PsyBlues</span><span lang="en">Live presentation of the PsyBlues album</span></div>
+      </div>
+      <div class="spotify ap d1">
+        <iframe src="https://open.spotify.com/embed/artist/53eCQZKiVsYebsUQgJksHy?utm_source=generator&amp;theme=0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="Pillotti no Spotify"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BIO -->
+<section id="bio" class="claro">
+  <div class="limite bio">
+    <div class="recorte ap"><img src="img/retrato.webp" alt="Retrato de Pillotti" loading="lazy"></div>
+    <div>
+      <p class="etq ap">Bio</p>
+      <h2 class="ap d1"><span lang="pt">Escuro, <em>mas feliz</em></span><span lang="en">Dark, <em>but joyful</em></span></h2>
+      <div lang="pt">
+        <p class="ap">Pillotti é DJ e produtor de Bento Gonçalves, no sul do Brasil. Começou a estudar produção musical em 2017 e, desde o primeiro contato com a música eletrônica, nunca mais parou.</p>
+        <p class="ap">O som dele é escuro, mas feliz: psytrance denso e agressivo atravessado por elementos de jazz e blues, uma mistura que ele chama de PsyBlues e que deu nome ao seu álbum de estreia, lançado em 2026 pela Phantom Unit Records com apoio de um fundo municipal de cultura.</p>
+        <p class="ap">Já tocou em 9 estados do Brasil, em festivais como Pulsar e Earthdance, e lançou por selos como Zenon Records, Alien Records e 333 Records. Para 2027, a agenda já passa de 10 datas e inclui a primeira turnê na Austrália.</p>
+        <p class="ap">Fora da cabine, é CEO da Tupinikin Music Agency, que agencia 20 artistas nacionais, e fundador da Bentrônica, festa de rua 100% gratuita e sem fins lucrativos, feita para fazer a cena psytrance crescer na sua cidade.</p>
+      </div>
+      <div lang="en">
+        <p class="ap">Pillotti is a DJ and producer from Bento Gonçalves, in southern Brazil. He started studying music production in 2017 and, from his very first contact with electronic music, never looked back.</p>
+        <p class="ap">His sound is dark, but joyful: dense, aggressive psytrance shot through with jazz and blues, a blend he calls PsyBlues. It also names his debut album, released in 2026 on Phantom Unit Records with support from a municipal arts fund.</p>
+        <p class="ap">He has played in 9 Brazilian states, at festivals such as Pulsar and Earthdance, and released on labels including Zenon Records, Alien Records and 333 Records. His 2027 calendar already counts more than 10 dates, including his first tour of Australia.</p>
+        <p class="ap">Away from the decks, he is CEO of Tupinikin Music Agency, which represents 20 Brazilian artists, and founder of Bentrônica, a free, non-profit street party built to grow the psytrance scene in his hometown.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NÚMEROS -->
+<section id="numeros">
+  <div class="limite">
+    <p class="etq ap"><span lang="pt">Em números</span><span lang="en">In numbers</span></p>
+    <h2 class="ap d1"><span lang="pt">A trajetória</span><span lang="en">The journey</span></h2>
+    <div class="numeros">
+      <div class="ap"><strong data-n="9">9</strong><span lang="pt">estados do Brasil com apresentações</span><span lang="en">Brazilian states played</span></div>
+      <div class="ap d1"><strong data-n="7">7</strong><span lang="pt">gravadoras com lançamentos</span><span lang="en">labels released on</span></div>
+      <div class="ap d2"><strong data-n="20">20</strong><span lang="pt">artistas na Tupinikin Music Agency</span><span lang="en">artists at Tupinikin Music Agency</span></div>
+      <div class="ap d3"><strong data-n="10" data-mais="+">10+</strong><span lang="pt">datas já marcadas para 2027, com turnê na Austrália</span><span lang="en">dates booked for 2027, Australia tour included</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa foto" aria-hidden="true"><img src="img/faixa_1.webp" alt="" loading="lazy"></div>
+
+<!-- CATÁLOGO -->
+<section id="catalogo" class="claro">
+  <div class="limite">
+    <p class="etq ap"><span lang="pt">Catálogo</span><span lang="en">Catalogue</span></p>
+    <h2 class="ap d1"><span lang="pt">Lançamentos</span><span lang="en">Releases</span></h2>
+    <table class="lanc">
+      <tr class="ap"><td class="ano">2026</td><td class="tit"><a href="https://soundcloud.com/pillotti/sets/psyblues-1" target="_blank" rel="noopener">PsyBlues</a><small lang="pt">Álbum de estreia</small><small lang="en">Debut album</small></td><td class="tipo"><span lang="pt">Álbum</span><span lang="en">Album</span></td><td class="selo">Phantom Unit Records</td></tr>
+      <tr class="ap"><td class="ano">2026</td><td class="tit"><a href="https://soundcloud.com/pillotti/pillotti-knowhow-roth-fogo" target="_blank" rel="noopener">Fogo</a><small>Pillotti, KnowHow &amp; Roth</small></td><td class="tipo">Single</td><td class="selo">Synk 87</td></tr>
+      <tr class="ap"><td class="ano">2026</td><td class="tit"><a href="https://soundcloud.com/pillotti/pillotti-l3af-p10" target="_blank" rel="noopener">P10</a><small>Pillotti &amp; L3AF</small></td><td class="tipo">Single</td><td class="selo">333 Records</td></tr>
+      <tr class="ap"><td class="ano">2024</td><td class="tit"><a href="https://soundcloud.com/pillotti/pillotti-kadum-l3af-hipoxya-strange-connection" target="_blank" rel="noopener">Strange Connection</a><small>Pillotti, Kadum, L3AF &amp; Hipoxya</small></td><td class="tipo">Single</td><td class="selo">Alien Records</td></tr>
+      <tr class="ap"><td class="ano">2023</td><td class="tit"><a href="https://soundcloud.com/pillotti/pillotti-arca-music-equivalent-out-now-on-zenon_records" target="_blank" rel="noopener">Equivalent</a><small>Pillotti &amp; ARCA Music</small></td><td class="tipo">Single</td><td class="selo">Zenon Records</td></tr>
+    </table>
+
+    <div class="album ap">
+      <iframe loading="lazy" title="PsyBlues no SoundCloud" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/pillotti/sets/psyblues-1&amp;color=%230a0a0a&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=false"></iframe>
+    </div>
+
+    <div class="duas">
+      <div class="ap">
+        <h3><span lang="pt">Gravadoras</span><span lang="en">Labels</span></h3>
+        <div class="tags"><span>Zenon Records</span><span>Alien Records</span><span>333 Records</span><span>Phantom Unit Records</span><span>Bantuh Records</span><span>Ubuntu Records</span><span>Minus 32 Records</span></div>
+      </div>
+      <div class="ap d1">
+        <h3><span lang="pt">Colaborações</span><span lang="en">Collaborations</span></h3>
+        <div class="tags"><span>Kadum</span><span>L3AF</span><span>Technology</span><span>ARCA Music</span><span>Marduk</span><span>Roth Live</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETOS -->
+<section id="projetos">
+  <div class="limite">
+    <p class="etq ap"><span lang="pt">Além da cabine</span><span lang="en">Beyond the booth</span></p>
+    <h2 class="ap d1"><span lang="pt">Projetos</span><span lang="en">Projects</span></h2>
+    <div class="projetos">
+      <article class="proj ap">
+        <div class="marca"><img src="img/logo_tupinikin.png" alt="Tupinikin Music Agency" loading="lazy"></div>
+        <h4>CEO</h4>
+        <p lang="pt">Tupinikin Music Agency: agência de booking que cuida da carreira de 20 artistas nacionais. É também quem agencia o Pillotti.</p>
+        <p lang="en">Tupinikin Music Agency: a booking agency managing the careers of 20 Brazilian artists, and Pillotti's own booking agency.</p>
+        <a class="link" href="mailto:bookingtupinikin@gmail.com">bookingtupinikin@gmail.com</a>
+      </article>
+      <article class="proj ap d1">
+        <div class="marca"><b>Bentrônica</b></div>
+        <h4><span lang="pt">Fundador</span><span lang="en">Founder</span></h4>
+        <p lang="pt">Evento de rua 100% gratuito e sem fins lucrativos em Bento Gonçalves, criado para fazer a cena psytrance crescer.</p>
+        <p lang="en">A 100% free, non-profit street event in Bento Gonçalves, created to grow the local psytrance scene.</p>
+        <a class="link" href="https://www.instagram.com/bentronica/" target="_blank" rel="noopener">@bentronica</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="faixa foto" aria-hidden="true"><img src="img/faixa_2.webp" alt="" loading="lazy" style="object-position:50% 35%"></div>
+
+<!-- AO VIVO -->
+<section id="ao-vivo">
+  <div class="limite">
+    <p class="etq ap"><span lang="pt">Ao vivo</span><span lang="en">Live</span></p>
+    <h2 class="ap d1"><span lang="pt">Na pista</span><span lang="en">On the floor</span></h2>
+    <div class="galeria">
+      <div class="foto larga ap"><img src="img/palco_larga.webp" alt="Pillotti na cabine, de costas, diante do palco decorado" loading="lazy"></div>
+      <div class="foto ap"><img src="img/palco_1.webp" alt="Pillotti sorrindo durante o set" loading="lazy"></div>
+      <div class="foto ap d1"><img src="img/palco_2.webp" alt="Pillotti comemorando na cabine" loading="lazy"></div>
+    </div>
+    <div class="palcos">
+      <div class="ap">
+        <h3><span lang="pt">Festivais</span><span lang="en">Festivals</span></h3>
+        <ul>
+          <li>Pulsar Festival<span>MG</span></li>
+          <li>Earthdance Festival<span>RS</span></li>
+          <li>Trancedência Festival<span>PR</span></li>
+          <li>Valhalla Festival<span>BA</span></li>
+          <li>High Nature Festival<span>RJ</span></li>
+          <li>Origens Gathering Festival<span>RS</span></li>
+        </ul>
+      </div>
+      <div class="ap d1">
+        <h3><span lang="pt">Vídeo ao vivo</span><span lang="en">Live video</span></h3>
+        <div class="video" data-yt="6U_iPknpvf4" data-start="2099" role="button" tabindex="0" aria-label="Play: Pillotti ao vivo">
+          <img src="https://i.ytimg.com/vi/6U_iPknpvf4/hqdefault.jpg" alt="" loading="lazy">
+          <button type="button" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 20 24"><path d="M0 0l20 12L0 24z" fill="currentColor"/></svg></button>
+        </div>
+        <p class="legenda"><span lang="pt">Sets de 2 horas · CDJs + mixer (pendrive)</span><span lang="en">2-hour sets · CDJs + mixer (USB)</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RIDER -->
+<section id="rider" class="claro">
+  <div class="limite duas" style="margin-top:0">
+    <div>
+      <p class="etq ap"><span lang="pt">Técnico</span><span lang="en">Technical</span></p>
+      <h2 class="ap d1">Rider</h2>
+      <table class="rider ap">
+        <tr><td><span lang="pt">Formato</span><span lang="en">Format</span></td><td><span lang="pt">DJ set com CDJs + mixer (pendrive)</span><span lang="en">DJ set on CDJs + mixer (USB)</span></td></tr>
+        <tr><td><span lang="pt">Duração</span><span lang="en">Set length</span></td><td><span lang="pt">2 horas</span><span lang="en">2 hours</span></td></tr>
+        <tr><td><span lang="pt">Mixer e players</span><span lang="en">Mixer &amp; players</span></td><td><span lang="pt">Sem exigência de modelo</span><span lang="en">No specific model required</span></td></tr>
+        <tr><td><span lang="pt">Retorno</span><span lang="en">Monitoring</span></td><td><span lang="pt">2 monitores de qualidade + sub, controlados pelo mixer</span><span lang="en">2 quality monitors + sub, controlled from the mixer</span></td></tr>
+        <tr><td><span lang="pt">Luz</span><span lang="en">Lighting</span></td><td><span lang="pt">Se possível, iluminação para gravação</span><span lang="en">If possible, lighting suitable for filming</span></td></tr>
+        <tr><td><span lang="pt">O artista leva</span><span lang="en">Artist brings</span></td><td><span lang="pt">Pendrive</span><span lang="en">USB stick</span></td></tr>
+        <tr><td><span lang="pt">Passagem de som</span><span lang="en">Soundcheck</span></td><td><span lang="pt">Não precisa</span><span lang="en">Not required</span></td></tr>
+      </table>
+    </div>
+    <div>
+      <p class="etq ap"><span lang="pt">Viagem e camarim</span><span lang="en">Travel &amp; backstage</span></p>
+      <h2 class="ap d1"><span lang="pt">Hospitalidade</span><span lang="en">Hospitality</span></h2>
+      <ul class="checa ap" lang="pt">
+        <li><b>Transporte:</b> aéreo + terrestre (motorista com telefone e horários)</li>
+        <li><b>Hospedagem:</b> quarto individual, perto do evento (aberto a outras opções)</li>
+        <li><b>No palco:</b> 2 litros de água e 2 Red Bull</li>
+        <li><b>Alimentação:</b> água e refeição no evento</li>
+        <li><b>Viaja:</b> sozinho, sem acompanhante</li>
+        <li><b>Divulgação:</b> artes enviadas antes para aprovação; posts em collab são bem-vindos</li>
+      </ul>
+      <ul class="checa ap" lang="en">
+        <li><b>Transport:</b> flights + ground transfer (driver, phone number and schedule)</li>
+        <li><b>Accommodation:</b> single room close to the venue (flexible)</li>
+        <li><b>On stage:</b> 2 litres of water and 2 Red Bull</li>
+        <li><b>Catering:</b> water and a meal at the event</li>
+        <li><b>Travels:</b> alone, no tour manager</li>
+        <li><b>Promotion:</b> artwork sent in advance for approval; collab posts welcome</li>
+      </ul>
+      <p class="aviso ap" lang="pt">Hotel e transporte confirmados com o artista até 15 dias antes da data.</p>
+      <p class="aviso ap" lang="en">Hotel and transport to be confirmed with the artist at least 15 days before the show.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="contato">
+  <div class="limite">
+    <p class="etq ap">Booking · <span lang="pt">atendimento mundial</span><span lang="en">worldwide</span></p>
+    <h2 class="ap d1"><span lang="pt">Leve o Pillotti <em>para a sua pista</em></span><span lang="en">Bring Pillotti <em>to your floor</em></span></h2>
+    <p class="agencia ap">Tupinikin Music Agency</p>
+    <a class="email ap" href="mailto:bookingtupinikin@gmail.com">bookingtupinikin@gmail.com</a>
+    <div class="botoes ap">
+      <button class="btn cheio" type="button" data-copiar="bookingtupinikin@gmail.com"><span lang="pt">Copiar e-mail</span><span lang="en">Copy e-mail</span></button>
+      <a class="btn" href="https://wa.me/5554996069618" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+  <nav class="redes ap" aria-label="Plataformas">
+    <a href="https://open.spotify.com/artist/53eCQZKiVsYebsUQgJksHy" target="_blank" rel="noopener">Spotify</a>
+    <a href="https://www.instagram.com/pillotti_music_/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://soundcloud.com/pillotti" target="_blank" rel="noopener">SoundCloud</a>
+    <a href="https://www.youtube.com/@pillottimusic" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://music.apple.com/us/artist/pillotti/1505746774" target="_blank" rel="noopener">Apple Music</a>
+    <a href="https://pillotti.bandcamp.com/" target="_blank" rel="noopener">Bandcamp</a>
+  </nav>
+</section>
+
+<footer>
+  <img src="img/logo_branco.png" alt="Pillotti" loading="lazy">
+  <p>Press kit · 2026</p>
+</footer>
+
+<div class="copiado" id="copiado" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  document.body.classList.remove('sem-js');
+  var html=document.documentElement;
+  // idioma: guardado > navegador
+  function poeIdioma(l){
+    html.setAttribute('data-l',l); html.lang=l==='pt'?'pt-BR':'en';
+    document.title='Pillotti · Press Kit';
+    document.querySelectorAll('.idioma button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});
+    try{localStorage.setItem('pk_idioma',l)}catch(e){}
+  }
+  var salvo=null; try{salvo=localStorage.getItem('pk_idioma')}catch(e){}
+  poeIdioma(salvo||((navigator.language||'pt').toLowerCase().indexOf('pt')===0?'pt':'en'));
+  document.querySelectorAll('.idioma button').forEach(function(b){b.addEventListener('click',function(){poeIdioma(b.dataset.set)})});
+
+  // barra
+  var barra=document.getElementById('barra');
+  addEventListener('scroll',function(){barra.classList.toggle('rolou',scrollY>40)},{passive:true});
+
+  // aparecer ao rolar + contador
+  function conta(el){
+    var fim=+el.dataset.n, mais=el.dataset.mais||'', t0=null;
+    function passo(t){ if(!t0)t0=t; var p=Math.min((t-t0)/1300,1); el.textContent=Math.round(fim*(1-Math.pow(1-p,3)))+(p===1?mais:''); if(p<1)requestAnimationFrame(passo); }
+    requestAnimationFrame(passo);
+  }
+  var reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){ if(!e.isIntersecting)return; e.target.classList.add('vis'); io.unobserve(e.target);
+      e.target.querySelectorAll('[data-n]').forEach(function(n){ if(!reduz) conta(n); }); })},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.ap').forEach(function(el){io.observe(el)});
+  } else document.querySelectorAll('.ap').forEach(function(el){el.classList.add('vis')});
+
+  // vídeo só carrega no clique (página abre rápido)
+  function tocar(v){
+    if(v.querySelector('iframe'))return;
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+v.dataset.yt+'?autoplay=1&rel=0&start='+(v.dataset.start||0);
+    f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true; f.title=v.getAttribute('aria-label');
+    v.appendChild(f);
+  }
+  document.querySelectorAll('.video').forEach(function(v){
+    v.addEventListener('click',function(){tocar(v)});
+    v.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault();tocar(v)} });
+  });
+
+  // copiar e-mail
+  var aviso=document.getElementById('copiado');
+  document.querySelectorAll('[data-copiar]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var txt=b.dataset.copiar, ok=function(){ aviso.textContent=html.dataset.l==='pt'?'E-mail copiado':'E-mail copied'; aviso.classList.add('on'); setTimeout(function(){aviso.classList.remove('on')},1800); };
+      if(navigator.clipboard) navigator.clipboard.writeText(txt).then(ok,function(){location.href='mailto:'+txt}); else location.href='mailto:'+txt;
+    });
+  });
+})();
+</script>
+</body>
+</html>
